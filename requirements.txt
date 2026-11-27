@@ -1,0 +1,11 @@
+numpy>=2.0
+scipy>=1.13
+soundfile>=0.13      # bundles libsndfile 1.2 (FLAC/OGG-Opus/MP3 read + write)
+requests>=2.31
+# notebook / evaluation
+matplotlib>=3.9
+pandas>=2.2
+scikit-learn>=1.5
+jupyter
+nbformat
+nbclient
