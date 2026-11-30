@@ -8,7 +8,7 @@ The 14 signals are independent pure functions. They run in parallel on a shared 
 context, and their scores are combined into a verdict: **Real / Inconclusive / AI**. A pure-NumPy
 logistic calibrator learns each signal's weight and direction from labelled data.
 
-Companion projects, same design: [ai-image-detector](https://github.com/Patotricks15/ai-image-detector) · [ai-music-detector](https://github.com/Patotricks15/ai-music-detector)
+Companion projects, same design: [ai-image-detector](https://github.com/Patotricks15/ai-image-detector) · [ai-music-detector](https://github.com/Patotricks15/ai-music-detector) · [ai-text-detector](https://github.com/Patotricks15/ai-text-detector) · [cross-modal report](https://github.com/Patotricks15/ai-detection-report)
 
 > **TL;DR of the experiment:**
 > - **Fixed thresholds fail.** Calibrated explainable signals reach AUC ≈ 0.73–0.74 within a benchmark but do not transfer across benchmarks. Each generator leaves a strong but *different* fingerprint.
